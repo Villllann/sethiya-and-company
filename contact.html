@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sethiya & Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar container">
+            <a href="index.html" class="brand">Sethiya & Company</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Contact</h1>
+                <p>Arrange a private presentation or request more information.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container grid two">
+                <form class="card form">
+                    <div class="form-row">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="interest">Interest</label>
+                        <select id="interest" name="interest">
+                            <option>Chiron</option>
+                            <option>Mistral</option>
+                            <option>Bolide</option>
+                            <option>Track Experience</option>
+                            <option>Service & Care</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Send Request</button>
+                    </div>
+                </form>
+                <div class="copy">
+                    <h2>Visit Us</h2>
+                    <p>By appointment only. Our team will tailor the session to your interests.</p>
+                    <div class="contact-cards">
+                        <div class="card">
+                            <div class="card-body">
+                                <h3>Showroom</h3>
+                                <p>Avant-Garde Park, Sector 21, Mumbai</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-body">
+                                <h3>Hours</h3>
+                                <p>Mon–Sat: 10:00–18:00 IST</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-body">
+                                <h3>Contact</h3>
+                                <p>+91 00000 00000<br>concierge@sethiyacompany.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Sethiya & Company. All rights reserved.</p>
+            <nav>
+                <ul class="footer-links">
+                    <li><a href="about.html">Heritage</a></li>
+                    <li><a href="services.html">Models</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <script src="script.js"></script>
+    </footer>
+    
+</body>
+</html>
